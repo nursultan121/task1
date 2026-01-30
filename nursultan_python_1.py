@@ -1,9 +1,9 @@
-num = int(input())
+slovo = input()
+n = int(input())
 
-def a18(age):
-    if age >= 18:
-        return "Доступ разрешен"
-    else:
-        return "Маловат еще"
-    
-print(a18(num))
+def slovochis(s, N):
+    for i in range(N):
+        print(s, end = ' ')
+    return ''
+
+print(slovochis(slovo, n))
