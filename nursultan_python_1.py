@@ -1,6 +1,6 @@
-your_name = input()
+num = int(input())
 
-def helloname(name):
-    return f'Привет {name}!'
+def kvad(n):
+    return f"Квадрат числа {n} равен {n ** 2}"
 
-print(helloname(your_name))
+print(kvad(num))
