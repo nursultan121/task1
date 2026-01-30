@@ -1,9 +1,5 @@
-slovo = input()
-n = int(input())
+sq = []
+for i in range(2):
+    sq.append(int(input()))
 
-def slovochis(s, N):
-    for i in range(N):
-        print(s, end = ' ')
-    return ''
-
-print(slovochis(slovo, n))
+print(max(sq))
