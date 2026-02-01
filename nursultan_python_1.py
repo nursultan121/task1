@@ -1,2 +1,8 @@
-for i in range(1, 5):
-    print(i ** 2, end = ' ')
+t = int(input())
+
+if 0 > t:
+    print('мороз')
+elif 25 < t:
+    print('жарко')
+else:
+    print('нормально')
