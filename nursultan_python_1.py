@@ -1,4 +1,6 @@
-num = int(input())
+s = input()
 
-if 10 <= num <= 20:
-    print("в диапозоне")
+if len(s) > 5:
+    print('длинное')
+else:
+    print('короткое')
