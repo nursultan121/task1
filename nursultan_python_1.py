@@ -1,3 +1,4 @@
-a, b = int(input()), int(input())
+login = input()
 
-print((a + b) / 2)
+if login != 'admin':
+    print('Доступ запрещен')
