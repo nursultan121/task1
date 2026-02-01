@@ -1,8 +1,3 @@
-t = int(input())
+s = input()
 
-if 0 > t:
-    print('мороз')
-elif 25 < t:
-    print('жарко')
-else:
-    print('нормально')
+print(f'{s}{s}')
