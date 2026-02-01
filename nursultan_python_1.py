@@ -1,6 +1,7 @@
 num = int(input())
+s = 0
 
-if num % 3 == 0:
-    print('да')
-else:
-    print('нет')
+for i in range(1, num + 1):
+    s += i
+
+print(s)
