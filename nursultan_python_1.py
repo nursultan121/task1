@@ -1,5 +1,3 @@
-num = int(input())
+a, b = int(input()), int(input())
 
-for i in range(num + 1):
-    print(num, end = ' ')
-    num -= 1
+print((a + b) / 2)
