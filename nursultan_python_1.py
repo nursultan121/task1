@@ -1,6 +1,6 @@
-s = input()
+num = int(input())
 
-if len(s) > 5:
-    print('длинное')
-else:
-    print('короткое')
+while num < 100:
+    num *= 2
+    
+print(num)
