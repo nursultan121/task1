@@ -1,1 +1,8 @@
-print(int(input()) * 0.9)
+num = int(input())
+
+if num == 5:
+    print('отлично')
+elif num == 4:
+    print('хорошо')
+else:
+    print('старайся')
