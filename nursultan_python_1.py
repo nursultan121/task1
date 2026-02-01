@@ -1,4 +1,4 @@
-word = input()
+num = int(input())
 
-if word[0] == 'а':
-    print("Начинается на А")
+if num == 7:
+    print('счастливое число')
