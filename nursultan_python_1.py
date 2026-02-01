@@ -1,8 +1,2 @@
-total = 0
-s = ''
-
-while s != '1 2 3 4 5 ':
-    total += 1
-    s += str(total) + ' '
-
-print(s)
+a, b = int(input()), int(input())
+print(f'"Сумма {a} и {b} равна {a + b}"')
