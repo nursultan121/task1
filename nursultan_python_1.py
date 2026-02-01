@@ -1,6 +1,4 @@
-s = input()
+a, b = int(input()), int(input())
 
-if len(s) == 0:
-    print('пусто')
-else:
-    print('не пусто')
+if a > 0 and b > 0:
+    print(a * b)
