@@ -1,6 +1,4 @@
-s = input()
-
-if 'а' in s:
-    print('найдена')
-else:
-    print('не найдено')
+while True:
+    n = input()
+    if 'стоп' in n:
+        break
