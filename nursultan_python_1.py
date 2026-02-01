@@ -1,7 +1,3 @@
-num = int(input())
-s = 0
-
-for i in range(1, num + 1):
-    s += i
-
-print(s)
+for i in range(1, 11):
+    if i % 2 == 0:
+        print(i, end = ' ')
