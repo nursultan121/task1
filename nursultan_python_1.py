@@ -1,5 +1,6 @@
-sq = []
-for i in range(2):
-    sq.append(int(input()))
-
-print(max(sq))
+s = int(input())
+if s > 0:
+    print("Плюс")
+else:
+    print("Минус")
+    
