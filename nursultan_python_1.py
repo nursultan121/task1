@@ -1,1 +1,4 @@
-print(input()[0])
+word = input()
+
+if word[0] == 'а':
+    print("Начинается на А")
