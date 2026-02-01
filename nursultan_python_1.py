@@ -1,4 +1,2 @@
-num = int(input())
-
-if not num != 0:
-    print('ноль')
+for i in range(1, 10):
+    print(2 * i)
