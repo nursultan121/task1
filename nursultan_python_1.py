@@ -1,4 +1,6 @@
-while True:
-    n = input()
-    if 'стоп' in n:
-        break
+s = input()
+
+if len(s) == 0:
+    print('пусто')
+else:
+    print('не пусто')
